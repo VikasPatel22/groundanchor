@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "groundanchor"
+version = "0.1.0"
+description = "Deterministic factual grounding and hallucination verification engine for AI agents and RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "groundanchor Contributors" }]
+keywords = ["hallucination", "rag", "verification", "grounding", "ai-safety", "agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/VikasPatel22/groundanchor"
+Repository = "https://github.com/VikasPatel22/groundanchor.git"
+
+[project.scripts]
+groundanchor = "groundanchor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["groundanchor*"]
